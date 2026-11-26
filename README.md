@@ -5,7 +5,7 @@
 Frontend for Coderr, a freelancer marketplace. Built with Vanilla
 JavaScript (no framework) and provided by the Developer Akademie.
 
-- **Live demo:** https://coderr.[DEINE-DOMAIN].de
+- **Live demo:** https://coderr.daniel-micklausch.de
 - **Backend:** [coderr_Backend](https://github.com/Mickida/coderr_Backend), hosted at https://mickida.pythonanywhere.com
 
 Guest logins are available on the login page.
